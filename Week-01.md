@@ -34,6 +34,6 @@
   * Arrow function (`const functionName = (<parameter list>) => {...}` instead of the regular function declaration
 * [React](https://reactjs.org/) - Front-End Javascript framework
   * Create-React-App [CRA](https://github.com/facebook/create-react-app)
-* [Node](https://nodejs.org/en/) - Back-End Javascript framework
+* [Node](https://nodejs.org/en/) - Back-End Javascript runtime
 
 * Homework for Tuesday - Complete [React Tutorial](https://reactjs.org/tutorial/tutorial.html) before the class. You should have a working Tic-Tac-Toe game implemented. 
