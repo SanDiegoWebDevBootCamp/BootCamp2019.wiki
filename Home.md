@@ -1,4 +1,4 @@
 Welcome to BootCamp 2019!
 
-* [Prerequisites]()
-* [Week 01]()
+* [Prerequisites](https://github.com/SanDiegoWebDevBootCamp/BootCamp2019/wiki/Prerequisites)
+* [Week 01](https://github.com/SanDiegoWebDevBootCamp/BootCamp2019/wiki/Week-01)
