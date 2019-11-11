@@ -24,6 +24,7 @@
   * push/pull
   * branch
   * merge
+  * [Useful Git commands](https://github.com/SanDiegoWebDevBootCamp/BootCamp2019/wiki/Useful-Git-commands)
 * Javascript Objects - [methods](https://www.w3schools.com/js/js_objects.asp)
 * [Modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) (export/import)
 * [ES6](https://www.w3schools.com/js/js_es6.asp)
