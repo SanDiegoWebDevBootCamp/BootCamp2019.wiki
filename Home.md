@@ -1,1 +1,4 @@
-Welcome to the BootCamp2019 wiki!
+Welcome to BootCamp 2019!
+
+* [Prerequisites]()
+* [Week 01]()
