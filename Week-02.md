@@ -16,6 +16,7 @@
   * callback function
   * promise
   * passing object as a parameter
+    * spread operator
 
 * Understanding someone else's code
   * Business problem
