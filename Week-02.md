@@ -2,8 +2,8 @@
 
 * Homework Review - React Tutorial Tic-Tac-Toe Game
 * Review what we have learned so far
-  * `const`
-  * variable
+  * [const vs var vs let](https://tylermcginnis.com/var-let-const/)
+    * scope - global, function, block
   * type
   * logical operators
   * for loop
