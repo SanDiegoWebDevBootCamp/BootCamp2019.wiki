@@ -15,8 +15,9 @@
     * undefined
     * object
   * [logical operators](https://javascript.info/logical-operators)
-    * &&
-    * ||
+    * && - AND
+    * || - OR
+    * ! - NOT
   * conditional statements
     * [if-else](https://javascript.info/ifelse)
   * control statements
