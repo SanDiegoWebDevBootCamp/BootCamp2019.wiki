@@ -41,16 +41,19 @@
 # Thursday
 
 * Javascript Fundamental - Exercise
-  * Write starbucks application
+  * Write Starbucks application
     * barista module
        1. Receive an order (using promise)
        2. Calculate how long the preparation would take (using random number generator)
-       3. If more than 3 seconds, reject the order
-       4. If no more than 3 seconds, complete the order after waiting
+       3. Double the time for "grande" and triple the time for "vente" order.
+       4. if order is for "latte", reject the order because you are out of milk
+       5. Otherwise, prepare (for however long) and fulfill the order (resolve)
     * customer module
        1. Place an order
+          * type can be "espresso", "latte", "americano"
+          * size can be "tall", "grande", "vente"
        2. Wait for an order
-       3. When order is completed, drink it!
+       3. When order is completed, drink it (by console.log)!
 
 * More Javascript fundamental
   * [Class](https://javascript.info/class)
