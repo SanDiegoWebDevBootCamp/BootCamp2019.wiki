@@ -83,3 +83,12 @@
 * Homework
   * Write calculator app and host it on your netlify domain
     * You may reference existing implementations but try to do everything on your own as much as possible.
+    * addition
+    * subtraction
+    * multiplication
+    * division
+    * =
+    * Extra credit
+       * Delete
+       * Clear
+       * History
