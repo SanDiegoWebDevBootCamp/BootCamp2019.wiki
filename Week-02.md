@@ -88,7 +88,4 @@
     * multiplication
     * division
     * =
-    * Extra credit
-       * Delete
-       * Clear
-       * History
+    * Extra credit - use [Material UI](https://material-ui.com/) to make your website look good!
