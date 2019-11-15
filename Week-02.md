@@ -84,6 +84,15 @@
   * Individual Project
 
 * Homework
+  * Extend your Starbucks application
+  * Add Cashier
+    * Cashier receives the order and pass it to barista
+    * Cashier calculates the price
+    * Forward promise from barista to the customer, along with the receipt (price)
+
+# Sunday
+
+* Homework
   * Write calculator app and host it on your netlify domain
     * You may reference existing implementations but try to do everything on your own as much as possible.
     * addition
