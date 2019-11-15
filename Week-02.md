@@ -31,8 +31,8 @@
 
 * More Javascript Fundamentals
   * passing object as a parameter
-    * destructuring
-    * spread operator
+    * [destructuring](https://javascript.info/destructuring-assignment)
+    * [spread operator](https://javascript.info/rest-parameters-spread-operator)
   * passing function as a parameter
   * [callback function](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced)
   * [promise](https://javascript.info/promise-basics)
