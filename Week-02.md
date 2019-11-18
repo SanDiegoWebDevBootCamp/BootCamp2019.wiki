@@ -63,6 +63,19 @@
   * Function
     * [arrow function](https://javascript.info/arrow-functions)
 
+* Homework
+  * Extend your Starbucks application
+  * Add Cashier
+    * Cashier receives the order and pass it to barista
+    * Cashier calculates the price
+    * Forward promise from barista to the customer, along with the receipt (price)
+
+# Sunday
+
+* Homework Review
+
+* Functions and modules Excercise
+
 * [React/JSX](https://reactjs.org/)
   * React fundamentals
     * jsx
@@ -82,15 +95,6 @@
   * Team Project
     * Instagram clone
   * Individual Project
-
-* Homework
-  * Extend your Starbucks application
-  * Add Cashier
-    * Cashier receives the order and pass it to barista
-    * Cashier calculates the price
-    * Forward promise from barista to the customer, along with the receipt (price)
-
-# Sunday
 
 * Homework
   * Write calculator app and host it on your netlify domain
