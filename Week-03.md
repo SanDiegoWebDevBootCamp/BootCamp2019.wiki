@@ -36,5 +36,11 @@
 # Sunday
 
 * Homework Review
+  * We now have a semi-working Calculator app. I ask you to commit at least three hours before our next session to complete this app
+  * Modify it to handle multiple digit calculation, such as 753 x 232
+  * Extra credit: Modify it to support multiple operations, such as 742 x 232 + 353
+  * Fix any bugs
+  * Please, ask any questions on our slack channel, so that we can learn from each other!
 
 * Instagram Clone Project
+  * I added the description and links to the repositories [here](https://github.com/SanDiegoWebDevBootCamp/sangstagram/wiki).
