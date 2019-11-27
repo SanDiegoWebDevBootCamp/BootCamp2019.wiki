@@ -11,6 +11,13 @@
   * Comment
   * Direct Message
 
+* git
+  * branch
+  * pull request (PR)
+  * merge
+
+* Assignments
+
 # Thursday
 
 # Sunday
