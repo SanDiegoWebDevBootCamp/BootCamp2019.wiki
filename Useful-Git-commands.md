@@ -5,3 +5,5 @@
 * `git add .` - stages my current changes and get them ready for commit
 * `git commit -m "message"` - commits my changes to the LOCAL repo
 * `git push` - push commits in my local repo to remote repo
+* `git branch -b <branch name>` - to create a branch from the current point
+* `git branch master` - to switch back to master branch
