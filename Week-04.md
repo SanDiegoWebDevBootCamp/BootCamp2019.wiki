@@ -23,6 +23,7 @@
   * `npm run storybook`
 
 * Assignments (due by Sunday 6 PM)
+  * Calculator - multiple operations (75 * 23 + 3)
   * Brandon/Danny: work together to complete `Header` and `Reactions` components
      * You will need to use `flex` to right/left align children components
      * Add `like` button with onClick function to increase the count
