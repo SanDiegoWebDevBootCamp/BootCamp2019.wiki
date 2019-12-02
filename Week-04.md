@@ -41,3 +41,12 @@ No class on Thursday
 # Sunday
 
 * Homework Review
+* Implement
+  * Header
+  * Reactions
+* Use Material UI to make our app look better
+
+* Homework for next Tuesday
+  * Jin - Extend `UserId` component to display an avatar and user id
+  * Danny - Add a form to add a new comment to a post.
+  * Brandon - Add a form to add a new post
